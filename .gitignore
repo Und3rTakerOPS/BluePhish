@@ -1,0 +1,16 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+myenv/
+
+# Local databases and runtime artifacts
+*.db
+report.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
