@@ -1,4 +1,4 @@
-﻿# BluePhish
+# BluePhish
 
 ## 1) Project Purpose
 BluePhish is a local Security Awareness lab designed to simulate phishing campaigns in a controlled environment and analyze user behavior in an ethical and auditable way.
@@ -12,6 +12,10 @@ Ethical boundaries:
 - use only in authorized environments
 - do not target real users without explicit approval and policy coverage
 - do not impersonate external brands (for example Google or Microsoft)
+
+<img width="1834" height="420" alt="blue1" src="https://github.com/user-attachments/assets/225f1296-a2df-4e22-9fe9-1dd3986b54eb" />
+
+<img width="1918" height="363" alt="blue2" src="https://github.com/user-attachments/assets/6e9f49dc-2ebd-479f-acb1-c986aaf77143" />
 
 ## 2) Quick Start (Windows PowerShell)
 
